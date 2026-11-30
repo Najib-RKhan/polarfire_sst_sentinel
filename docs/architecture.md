@@ -43,9 +43,9 @@ The required prototype includes local capture, bare-metal control and the connec
 
 ## Sources
 
-- [SS-001 rev 0.2 engineering specification, October 2](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view)
-- [October 4 proposal diagram in the submission folder](https://drive.google.com/file/d/1G4NWV5iIAlTMgEF2zxYFcl1SMLZ2jaKP/view)
-- [Rev B working diagram](https://drive.google.com/file/d/1BhLBgPq3l8x-O_VmsyD07SeUtTwcEuww/view)
-- [October 4 Project Overview](https://docs.google.com/document/d/1G27aqujVvOzs9bKqfjdaUtT7XLPhhXpfu0xVjsceilQ/edit)
-- [Innovation and Expected Impact](https://docs.google.com/document/d/1koZ8ofN1NPonD4qUJLZAlMJ48hDH04ExIt4RwVFEBdM/edit)
-- [Project glossary](https://docs.google.com/document/d/11SslHYJpnwEKt5_YOGyrdMPg1CKW_LIsZMeoIMurW3w/edit)
+- SS-001 rev 0.2 engineering specification, October 2
+- October 4 proposal diagram in the submission folder
+- Rev B working diagram
+- October 4 Project Overview
+- Innovation and Expected Impact
+- Project glossary

@@ -24,7 +24,7 @@ Selected teams are expected to build on the kit Microchip ships. Extra hardware 
 
 ## Schedule
 
-The October 8 rules move proposal close from October 3 in the [older Drive copy](https://drive.google.com/file/d/1aYgWgDWJxvGwbWsL-et7ZBESQ0OZ1L2i/view) to October 24. The public schedule starts selection October 26 and the current rules list October 25. Confirm portal naming and submission details under O02.
+The October 8 rules move proposal close from October 3 in the older Drive copy to October 24. The public schedule starts selection October 26 and the current rules list October 25. Confirm portal naming and submission details under O02.
 
 | Phase | October 8 rules |
 | --- | --- |

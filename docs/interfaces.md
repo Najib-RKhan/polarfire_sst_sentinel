@@ -76,5 +76,5 @@ Parser limits reject oversized headers before allocating. An incomplete file mus
 
 ## Sources
 
-- [SS-001 rev 0.2, §§6 and 11–16](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view)
-- [October 4 proposal diagram, pp. 1 and 3](https://drive.google.com/file/d/1G4NWV5iIAlTMgEF2zxYFcl1SMLZ2jaKP/view)
+- SS-001 rev 0.2, §§6 and 11–16
+- October 4 proposal diagram, pp. 1 and 3

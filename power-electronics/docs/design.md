@@ -26,5 +26,5 @@ See [component research](research/components.md), [system interfaces](../../docs
 
 ## Sources
 
-- [SS-001 rev 0.2, §§4–6, 8, 17 and 26](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view)
-- [October 4 proposal diagram, pp. 1–3](https://drive.google.com/file/d/1G4NWV5iIAlTMgEF2zxYFcl1SMLZ2jaKP/view)
+- SS-001 rev 0.2, §§4–6, 8, 17 and 26
+- October 4 proposal diagram, pp. 1–3

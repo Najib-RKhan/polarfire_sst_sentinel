@@ -186,4 +186,4 @@ The tests that will fall on this side either way:
 
 ## Source documents
 
-[SS-001 rev 0.2, §§12–16 and 26](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view) defines the proposed software baseline. The [October 4 proposal diagram](https://drive.google.com/file/d/1G4NWV5iIAlTMgEF2zxYFcl1SMLZ2jaKP/view) clarifies the J26 variants tracked in the [interface contract](../../docs/interfaces.md).
+SS-001 rev 0.2, §§12–16 and 26 defines the proposed software baseline. The October 4 proposal diagram clarifies the J26 variants tracked in the [interface contract](../../docs/interfaces.md).

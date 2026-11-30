@@ -16,5 +16,5 @@ O04 covers kit and constraints, O09 covers ADC interface and recovery, and O10 c
 
 ## Sources
 
-- [SS-001 rev 0.2, §§6–12, 14, 21 and 26](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view)
-- [October 4 proposal diagram, pp. 1–3](https://drive.google.com/file/d/1G4NWV5iIAlTMgEF2zxYFcl1SMLZ2jaKP/view)
+- SS-001 rev 0.2, §§6–12, 14, 21 and 26
+- October 4 proposal diagram, pp. 1–3

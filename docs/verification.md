@@ -25,5 +25,5 @@ Retain requirement and test IDs from SS-001. Record the reviewed date, owner, bu
 
 ## Sources
 
-- [SS-001 rev 0.2, §§18–20, 26–27](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view)
-- [October 4 proposal diagram, p. 4](https://drive.google.com/file/d/1G4NWV5iIAlTMgEF2zxYFcl1SMLZ2jaKP/view)
+- SS-001 rev 0.2, §§18–20, 26–27
+- October 4 proposal diagram, p. 4

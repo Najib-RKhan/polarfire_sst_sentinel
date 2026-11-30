@@ -12,4 +12,4 @@ Use this register to find open choices that affect multiple workstreams. Start w
 
 When a choice is settled, record the decision and rationale in its owning design page. Update the row with the outcome, review date, reviewer and link to the supporting evidence. Keep the same ID if a board or design revision reopens the question.
 
-The IDs come from [SS-001 rev 0.2, section 26](https://drive.google.com/file/d/11rA9AERkesEMwoXHuLPvDYnvJkwX-F72/view).
+The IDs come from SS-001 rev 0.2, section 26.
