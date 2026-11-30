@@ -4,7 +4,7 @@ SST Sentinel is entered in **Track 2** of the Microchip / DigiKey PolarFire FPGA
 
 Official page: [PolarFire FPGA Design Contest](https://www.microchip.com/en-us/campaigns/polarfire-fpga-design-contest)
 
-The rules that matter for day-to-day work are summarized below from the PolarFire FPGA Design Contest 2026 official rules. That PDF and the signed-in portal are the controlling text.
+Use the [current official rules linked by Microchip](https://ww1.microchip.com/downloads/aemDocuments/documents/FPGA/campaign/PolarFire_FPGA_Design_Contest_2026_Offical_Rules.pdf) and the signed-in portal for submission requirements. Microchip lists this rules revision as October 8, 2026.
 
 ## Why Track 2
 
@@ -24,14 +24,15 @@ Selected teams are expected to build on the kit Microchip ships. Extra hardware 
 
 ## Schedule
 
-The PDF and the public contest page do not agree on the proposal close. Plan from the earlier date until someone checks the signed-in portal.
+The October 8 rules move proposal close from October 3 in the [older Drive copy](https://drive.google.com/file/d/1aYgWgDWJxvGwbWsL-et7ZBESQ0OZ1L2i/view) to October 24. The public schedule starts selection October 26 and the current rules list October 25. Confirm portal naming and submission details under O02.
 
-| Phase | Rules PDF | Public contest page (fetched 3 Oct 2026) |
-| --- | --- | --- |
-| Proposal | 7 Aug 2026 – **3 Oct 2026, 11:59 PM PDT** | 7 Aug 2026 – **24 Oct 2026** |
-| Selection | 5 Oct – 28 Nov 2026 | 26 Oct – 28 Nov 2026 |
-| Build | 30 Nov 2026 – **27 Mar 2027, 11:59 PM PDT** | 30 Nov 2026 – 27 Mar 2027 |
-| Winners | 15 May 2027 | 15 May 2027 |
+| Phase | October 8 rules |
+| --- | --- |
+| Proposal | August 7 – October 24, 2026, 11:59 PM PDT |
+| Selection | October 25 – November 28, 2026 |
+| Build | November 30, 2026 – March 27, 2027 |
+| Final submission | March 27, 2027, 11:59 PM PDT |
+| Winners | May 15, 2027 |
 
 Top 25 teams per track become semi-finalists and may receive a kit. Finalists need a working prototype on that kit.
 
